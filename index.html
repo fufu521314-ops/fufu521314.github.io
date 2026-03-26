@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 每日運勢占卜 🔮</h1>
+            <p>點擊下方水晶球按鈕，揭曉你今天的專屬命運</p>
+        </header>
+        
+        <main>
+            <!-- 初始占卜畫面 -->
+            <div id="start-section" class="active">
+                <button id="draw-btn" class="mystic-btn">
+                    <span class="btn-text">開始占卜</span>
+                    <span class="btn-icon">✨</span>
+                </button>
+            </div>
+
+            <!-- 載入動畫畫面 -->
+            <div id="loading-section" class="hidden">
+                <div class="crystal-ball">
+                    <div class="glow"></div>
+                </div>
+                <p>正在連結星際能量...</p>
+            </div>
+
+            <!-- 占卜結果畫面 -->
+            <div id="result-section" class="hidden">
+                <div class="result-card">
+                    <h2 id="result-name">大吉</h2>
+                    <p id="result-desc" class="result-desc">短評說明</p>
+                    
+                    <div class="analysis-grid">
+                        <div class="analysis-item">
+                            <h3>💼 工作</h3>
+                            <p id="result-work">內容</p>
+                        </div>
+                        <div class="analysis-item">
+                            <h3>📚 學業</h3>
+                            <p id="result-study">內容</p>
+                        </div>
+                        <div class="analysis-item">
+                            <h3>❤️ 愛情</h3>
+                            <p id="result-love">內容</p>
+                        </div>
+                        <div class="analysis-item">
+                            <h3>💰 金錢</h3>
+                            <p id="result-money">內容</p>
+                        </div>
+                    </div>
+
+                    <p id="result-conclusion" class="conclusion">結語</p>
+                </div>
+                
+                <button id="retry-btn" class="mystic-btn secondary">
+                    再占卜一次 🔄
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
